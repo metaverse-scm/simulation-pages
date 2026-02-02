@@ -1,0 +1,23 @@
+{
+  "version": "1.0.5.dev1+g5dcbf44af",
+  "notes": "1. 增加生产指标",
+  "pub_date": "2026-02-02T10:00:00Z",
+  "platforms": {
+    "generic": {
+      "signature": "",
+      "url": ""
+    },
+    "linux-x86_64": {
+      "signature": "",
+      "url": ""
+    },
+    "windows-x86_64": {
+      "signature": "",
+      "url": ""
+    },
+    "darwin-x86_64": {
+      "signature": "",
+      "url": ""
+    }
+  }
+}
